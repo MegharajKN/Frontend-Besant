@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+       body {
+          margin: 0;
+          overflow: hidden; /* Prevents tiny accidental scrollbars */
+        }
+
+.container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  justify-items:left;
+
+  width: 100vw;
+  height: 100vh;
+  padding:20px;
+  column-gap: 20%;
+}
+
+
+
+.right {
+  display: grid;
+  margin-right:50px;
+  height: 100%;
+  gap: 10px; /* Remove gap if you want them to touch perfectly */
+  overflow-y: scroll;
+}
+.left iframe{
+  height: 90%;
+}
+
+
+/* Ensure iframes fill their parent divs entirely */
+iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block; /* Removes bottom whitespace */
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            
+                 <iframe  src="VID-20260304-WA0005.mp4"></iframe>
+                 <h1>Iphone 17 Launch | Apple launch | Demonstrated by</h1>
+           
+
+        </div>
+        <div class="right">
+           
+                <iframe   src="VID-20260304-WA0005.mp4" ></iframe>
+            
+               <p>Lorem ipsum view</p>
+                <iframe   src="VID-20260304-WA0005.mp4" ></iframe>
+                <p>Lorem ipsum view</p>
+                 <iframe   src="VID-20260304-WA0005.mp4" ></iframe>
+                 <p>Lorem ipsum view</p>
+                  <iframe   src="VID-20260304-WA0005.mp4" ></iframe>
+                  <p>Lorem ipsum view</p>
+            
+        </div>
+    </div>
+</body>
+</html>
